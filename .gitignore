@@ -1,0 +1,21 @@
+# Executed notebook (large, contains embedded chart outputs)
+analysis_executed.ipynb
+
+# Environment / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated chart outputs (reproduced by running analysis.ipynb)
+*.png
+
+# Personal prep files
+VIDEO_SCRIPT.md
+
+# macOS
+.DS_Store
+build_deck.py
